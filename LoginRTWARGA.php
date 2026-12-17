@@ -168,6 +168,9 @@ include "koneksi.php";
                     <button class="btn"
                         onclick="window.location.href='https:www.youtube.com/@komikrangga?si=SZfd34UySTgiy5KO'">Youtube
                         Kami</button>
+                    <button class="btn"
+                        onclick="window.location.href='game.php'">Minigame 
+                        Kami</button>
                 </div>
             </div>
             <img src="image/apas.png" alt="" class="imagea">

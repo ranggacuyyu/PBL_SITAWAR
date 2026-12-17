@@ -29,7 +29,9 @@
 
         body {
             font-family: 'Outfit', sans-serif;
-            background: var(--bg);
+            background-image: url(image/download.jpg);
+            background-size: cover;
+            background-position: center;
             height: 100vh;
             display: flex;
             flex-direction: column;
@@ -87,7 +89,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            background-color: #e5e7eb;
+            background-color: #88976cce;
             background-image:
                 radial-gradient(#9ca3af 1px, transparent 1px),
                 radial-gradient(#9ca3af 1px, transparent 1px);
@@ -451,7 +453,7 @@
                 BARU! ✨</p>
             <p id="final-msg" style="color: #6b7280;">Warga senang dengan pelayanan Anda.</p>
             <button class="btn-start" onclick="game.start()">MAIN LAGI</button>
-            <button onclick="location.href='index.php'"
+            <button onclick="location.href='loginRTWARGA.php'"
                 style="margin-top: 1rem; background: transparent; border: none; color: #6b7280; font-weight: 600; cursor: pointer;">Kembali
                 ke Dashboard</button>
         </div>
@@ -491,7 +493,7 @@
 
         <!-- Controls -->
         <div class="controls">
-            <div style="position: relative;">
+            <div style="position: relative; margin-right: 400px;">
                 <button class="btn-action btn-reject" onclick="game.handleSwipe('left')">✕</button>
                 <div class="key-hint">A / Kiri</div>
             </div>
